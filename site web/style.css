@@ -1,0 +1,266 @@
+
+@font-face {
+        font-family: 'orc-a-std';
+        src: url('ocr-a-std.otf');
+        
+}
+body{
+    margin: 0 auto;
+}
+
+.texte{
+    font-family : 'orc-a-std', monospace;
+    color : rgb(255, 123, 0)
+}
+
+section.top{
+    background-image: url(image/img_back_top.jpg);
+    background-size: cover;
+    height: 625px;
+}
+header.header{
+    display : flex;
+    align-items: center;
+    background-color: rgba(165, 8, 8, 0.432);
+    padding: 20px ;
+    height: 80px;
+        
+}
+header.header img{
+    width: 130px;
+}
+
+.slogan{
+    font-size: 50px;
+    text-align: center;
+    height : 400px
+
+}
+
+
+/* menu de navigation */
+ul.menu{
+    list-style: none;
+    display: flex;
+    
+}
+
+ul.menu li{
+    margin-left: 20px;
+    width: 120px;
+}
+
+.connexion-btn{
+    margin-left: auto;
+    font-size: 30px;
+    color: rgb(255, 255, 255);
+    display: inline-block;
+    
+}
+
+
+/* menu d acueil  */
+div.acueil{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 50px;
+    ;
+}
+
+div.icon{
+    display : flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    
+}
+
+.fi-rr-shopping-cart{
+    font-size: 50px;
+    
+}
+.fi-brands-instagram{
+    font-size: 50px;
+    
+}
+
+.fi-rr-envelope{
+    font-size: 50px;
+    
+}
+
+.fi-rr-marker{
+    font-size: 50px;
+    
+}
+
+.fi-rr-phone-call{
+    font-size: 50px;
+    
+}
+
+/* presentation */
+div.presentation{
+    padding: 20px;
+    text-align: center;
+}
+
+
+
+/* login */
+body.login{
+    background-image: url(image/img_back_top.jpg);
+    background-size: cover;
+    height: 100%;   
+}
+
+
+div.formulaire{
+    margin:  100px auto;
+    padding: 30px;
+
+    background-color: rgba(165, 8, 8, 0.432);
+    width: 500px;
+    height: 400px;
+}
+
+
+.form{
+    padding: 10px;
+    height: 180px;
+    background-color: white;
+}
+
+.btn{
+    margin-top: 130px;
+    padding: 10px;
+    width: 100%;
+    background-color: rgb(189, 13, 13);
+    color: white;
+    font-size: 20px;
+    
+    
+}
+
+/* contact */
+div.contact{
+    margin:  100px 100px;
+    padding: 30px;
+    text-align: center;
+
+    background-color: rgba(165, 8, 8, 0.432);
+    width: auto;
+    size: 100%;
+}
+
+#contact {
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    font-size: 20px;
+    
+}
+
+
+
+/* produits */
+
+body.produits{
+    background-image: url(image/img_back_top.jpg);
+    background-size: cover;
+    height: 100%;   
+}
+
+div.vitrine{
+    padding: 30px;
+    margin:  35px 50px;
+    background-color: rgba(165, 8, 8, 0.432);
+    width: auto;
+    size: 100%;
+    display: flex; 
+    align-items: center;
+    text-align: center;
+
+}
+
+div.produits{
+     
+    width: 700px;
+}
+
+#titre{
+    font-size: 30px;
+    text-align: center;
+    margin-top: 35px;
+}
+
+
+
+div.info{
+    margin : 100px 200px;
+}
+
+.commande{
+    margin-top: 20px;
+}
+
+.fi-rr-angle-right{
+    margin-top: 150px;
+    font-size: 50px;
+}
+
+.fi-rr-angle-left{
+    margin-top: 150px;
+    font-size: 50px;
+}
+
+
+.image{
+    
+    height: 300px;
+}
+
+
+/* precommande */
+div.precommande{
+    margin:  100px auto;
+    padding: 30px;
+    display: flex;
+    background-color: rgba(165, 8, 8, 0.432);
+    width: 1000px;
+    height: 400px;
+}
+
+.form2{
+    
+    padding: 10px;
+    height: 200px;
+    background-color: white;
+}
+
+
+#paiement{
+    margin-left: -250px;
+}
+
+/* revendeurs */
+
+div.revendeurs{
+    margin:  100px auto;
+    padding: 30px;
+    text-align: center;
+    background-color: rgba(165, 8, 8, 0.432);
+    width: 500px;
+    height: 400px;
+}
+
+div.devenirrevendeurs{
+    margin:  100px auto;
+    padding: 30px;
+    display: flex;
+    background-color: rgba(165, 8, 8, 0.432);
+    width: 1100px;
+    height: 400px;
+}
+#magasin{
+    margin-left: 50px;
+}
